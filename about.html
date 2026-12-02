@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | My Mindz Designz</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+<link rel="stylesheet" href="css/styles.css">
+
+</head>
+<body>
+
+<header>
+    <nav class="navbar md:navbar-expand bg-1 fg-2">
+        <div class="container-fluid px-5">
+            <a class="navbar-brand" href="index.html">
+                My Mindz Designz
+            </a>
+
+            <button
+                class="btn-icon navbar-toggler"
+                type="button"
+                data-bs-toggle="drawer"
+                data-bs-target="#portfolioNavigation"
+                aria-controls="portfolioNavigation"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <dialog class="drawer drawer-end" tabindex="-1"
+                id="portfolioNavigation"
+                aria-labelledby="navbarTextLabel">
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="navbarTextLabel">Menu</h5>
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="drawer"
+                        aria-label="Close"></button>
+                </div>
+
+                <div class="drawer-body">
+                    <ul class="navbar-nav md:ms-auto mb-2 md:mb-0">
+                        <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>    
+                        </li>
+                        <li class="nav-item">
+                           <a class="nav-link"
+                    
+                               href="projects.html">Projects</a>
+                        </li>
+                        <li class="nav-item">
+                           <a class="nav-link active"
+                           aria-current="page"
+                                href="about.html">About</a>
+                        </li>
+                    </ul>
+                </div>
+            </dialog>
+        </div>
+    </nav>
+</header>
+ 
+
+
+<main>
+    <div class="container py-5">
+
+        <div class="portfolio-heading">
+          <h1 class="portfolio-tagline">About Me</h1>
+        </div>
+
+        <div class="row g-4 align-items-center">
+
+            <!-- Left Column: Biography -->
+          <div class="col-12 md:col-7 col-md-7">
+<p>
+    Hi, I'm <strong style="color: var(--bright-turquoise);">Cindy Torres</strong>, the creative mind behind My Mindz Designz.
+    I'm currently completing my Graphic Design education at Fresno
+    City College, with interests in editorial design, branding,
+    web design, social media, and motion graphics. I love bold
+    typography, expressive colors, and experimenting with designs
+    that don't always follow the rules.
+</p>
+
+<p>
+    Beyond the classroom, I put my skills into practice through
+    my own website and social media brand. I'm interested in
+    creative opportunities that combine visual storytelling with
+    purposeful design. For me, creativity is finding a little
+    order in the chaos without losing what makes it interesting.
+</p> 
+<p style="color: var(--bright-turquoise);">
+    <strong>Bold imagination. Intentional design.
+    That's My Mindz Designz.</strong>
+</p>
+
+            </div>
+
+            <!-- Right Column: Creative Artwork -->
+        <div class="col-12 md:col-5 col-md-5 text-center">
+
+                <img
+                src="images/about-art.jpg"   
+                    class="img-fluid"
+                    alt="Artistic portrait with electric blue glitter"
+                >
+
+            </div>
+
+        </div>
+<section class="about-skills mt-5 pb-4"
+    aria-labelledby="skills-heading">
+
+    <h2 id="skills-heading">Skills and Tools</h2>
+
+   <div class="row g-4 skills-grid">
+
+    <div class="col-12 md:col-6">
+        <h3>Graphic Design &amp; Photography</h3>
+        <ul>
+            <li>Adobe Photoshop</li>
+            <li>Adobe Illustrator</li>
+            <li>Adobe InDesign</li>
+            <li>Adobe Lightroom</li>
+            <li>Adobe Camera Raw</li>
+            <li>GIMP</li>
+            <li>Photography</li>
+        </ul>
+    </div>
+
+    <div class="col-12 md:col-6">
+        <h3>Motion Graphics &amp; Video</h3>
+        <ul>
+            <li>Adobe After Effects</li>
+            <li>Adobe Premiere Pro</li>
+            <li>Adobe Animate</li>
+            <li>Adobe Audition</li>
+            <li>Adobe Media Encoder</li>
+            <li>Blender</li>
+        </ul>
+    </div>
+
+    <div class="col-12 md:col-6">
+        <h3>Web &amp; Digital Design</h3>
+        <ul>
+            <li>Figma</li>
+            <li>Visual Studio Code</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Bootstrap</li>
+            <li>WordPress</li>
+            <li>Social Media Design</li>
+        </ul>
+    </div>
+
+    <div class="col-12 md:col-6">
+        <h3>Creative Development</h3>
+        <ul>
+            <li>Storyboarding</li>
+            <li>Screenwriting</li>
+        </ul>
+    </div>
+
+</div>
+
+</section>
+    </div>
+</main>
+
+
+
+<footer class="site-footer">
+    <div class="container">
+        <p class="mb-0">
+            &copy; 2026 My Mindz Designz
+        </p>
+    </div>
+</footer>
+   
+
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+</body>
+</html>  
