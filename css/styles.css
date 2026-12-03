@@ -427,7 +427,7 @@ body:has(a[href="projects.html"].active) main > .container {
     font-family: var(--body-font);
     max-width: 85%;
     margin-inline: auto;
-    margin-top: 64px !important;
+    margin-top: 90px !important;
 }
 
 @media (max-width: 767px) {
