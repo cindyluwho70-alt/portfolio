@@ -832,8 +832,8 @@ body:has(a[href="about.html"].active) main img {
 
 @media (min-width: 768px) {
     body:has(a[href="about.html"].active) main .row > .col-md-7 p {
-        font-size: 22px;
-        line-height: 1.6;
+        font-size:20px;
+        line-height: 1.7;
     }
 
     .about-skills {
@@ -842,9 +842,10 @@ body:has(a[href="about.html"].active) main img {
 }
 /* About artwork desktop placement */
 @media (min-width: 768px) {
-    body:has(a[href="about.html"].active) main img {
-        transform: translateY(60px);
-    }
+body:has(a[href="about.html"].active) main img {
+   transform: translateY(0px) scale(1.05);
+    transform-origin: right center;
+} 
 }
 /* Skills and Tools tag cloud */
 .about-skills {
